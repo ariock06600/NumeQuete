@@ -1,0 +1,6 @@
+{
+  "name": "NuméQuête",
+  "description": "Plateforme ludique de quêtes et mini-jeux pour maîtriser les compétences numériques du CE1 à la 6ème.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
