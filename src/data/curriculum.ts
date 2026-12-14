@@ -4,33 +4,60 @@ import type {
   WorldItem,
 } from '../types/quests';
 
+import heroArchipelagoImg from '../assets/images/hero_adventure_archipelago_1797248987540.jpg';
+import companionOwlImg from '../assets/images/companion_explorer_owl_1797248987216.jpg';
+import heroWorldImg from '../assets/images/hero_numequete_world_1797248276107.jpg';
+import worldAtelierImg from '../assets/images/world_item1_atelier_1797248276464.jpg';
+import deskHardwareImg from '../assets/images/exercise_desk_hardware_1797248276702.jpg';
+import folderBackpackImg from '../assets/images/exercise_folder_backpack_1797248277595.jpg';
+import cableTroubleshootImg from '../assets/images/exercise_cable_troubleshoot_1797248279602.jpg';
+import networkMapImg from '../assets/images/exercise_network_map_1797248278518.jpg';
+import worldPhareImg from '../assets/images/world_item2_phare_1797249864169.jpg';
+import ce1CareDeskImg from '../assets/images/exercise_ce1_care_desk_1797249864394.jpg';
+import ce2PrivacyChestImg from '../assets/images/exercise_ce2_privacy_chest_1797249865252.jpg';
+import cm1PhishingScrollImg from '../assets/images/exercise_cm1_phishing_scroll_1797249867346.jpg';
+import sixiemePrivacyShieldImg from '../assets/images/exercise_6e_privacy_shield_1797249866395.jpg';
+import worldArtsImg from '../assets/images/world_item3_arts_1797250352511.jpg';
+import w3Ce1PosterImg from '../assets/images/exercise_w3_ce1_poster_studio_1797250356398.jpg';
+import w3Ce2PhotoFrameImg from '../assets/images/exercise_w3_ce2_photo_frame_1797250353988.jpg';
+import w3Cm1SpreadsheetImg from '../assets/images/exercise_w3_cm1_spreadsheet_1797250355042.jpg';
+import w3SixiemeMultimediaImg from '../assets/images/exercise_w3_6e_multimedia_1797250355010.jpg';
+import worldObservatoireImg from '../assets/images/world_item4_observatoire_1797250841656.jpg';
+import w4Ce1BrowserImg from '../assets/images/exercise_w4_ce1_browser_1797250841287.jpg';
+import w4Cm1UrlTelescopeImg from '../assets/images/exercise_w4_cm1_url_telescope_1797250842887.jpg';
+import w4Cm2FactCheckImg from '../assets/images/exercise_w4_cm2_factcheck_1797250843386.jpg';
+import worldPortImg from '../assets/images/world_item5_port_1797251452330.jpg';
+import w5Ce1PostcardImg from '../assets/images/exercise_w5_ce1_postcard_1797251452509.jpg';
+import w5Cm1MailboxImg from '../assets/images/exercise_w5_cm1_mailbox_1797251453548.jpg';
+import w5SixiemeCollabImg from '../assets/images/exercise_w5_6e_collab_1797251453702.jpg';
+
 export const ASSETS = {
-  heroArchipelago: '/src/assets/images/hero_adventure_archipelago_1797248987540.jpg',
-  companionOwl: '/src/assets/images/companion_explorer_owl_1797248987216.jpg',
-  heroWorld: '/src/assets/images/hero_numequete_world_1797248276107.jpg',
-  worldAtelier: '/src/assets/images/world_item1_atelier_1797248276464.jpg',
-  deskHardware: '/src/assets/images/exercise_desk_hardware_1797248276702.jpg',
-  folderBackpack: '/src/assets/images/exercise_folder_backpack_1797248277595.jpg',
-  cableTroubleshoot: '/src/assets/images/exercise_cable_troubleshoot_1797248279602.jpg',
-  networkMap: '/src/assets/images/exercise_network_map_1797248278518.jpg',
-  worldPhare: '/src/assets/images/world_item2_phare_1797249864169.jpg',
-  ce1CareDesk: '/src/assets/images/exercise_ce1_care_desk_1797249864394.jpg',
-  ce2PrivacyChest: '/src/assets/images/exercise_ce2_privacy_chest_1797249865252.jpg',
-  cm1PhishingScroll: '/src/assets/images/exercise_cm1_phishing_scroll_1797249867346.jpg',
-  sixiemePrivacyShield: '/src/assets/images/exercise_6e_privacy_shield_1797249866395.jpg',
-  worldArts: '/src/assets/images/world_item3_arts_1797250352511.jpg',
-  w3Ce1Poster: '/src/assets/images/exercise_w3_ce1_poster_studio_1797250356398.jpg',
-  w3Ce2PhotoFrame: '/src/assets/images/exercise_w3_ce2_photo_frame_1797250353988.jpg',
-  w3Cm1Spreadsheet: '/src/assets/images/exercise_w3_cm1_spreadsheet_1797250355042.jpg',
-  w3SixiemeMultimedia: '/src/assets/images/exercise_w3_6e_multimedia_1797250355010.jpg',
-  worldObservatoire: '/src/assets/images/world_item4_observatoire_1797250841656.jpg',
-  w4Ce1Browser: '/src/assets/images/exercise_w4_ce1_browser_1797250841287.jpg',
-  w4Cm1UrlTelescope: '/src/assets/images/exercise_w4_cm1_url_telescope_1797250842887.jpg',
-  w4Cm2FactCheck: '/src/assets/images/exercise_w4_cm2_factcheck_1797250843386.jpg',
-  worldPort: '/src/assets/images/world_item5_port_1797251452330.jpg',
-  w5Ce1Postcard: '/src/assets/images/exercise_w5_ce1_postcard_1797251452509.jpg',
-  w5Cm1Mailbox: '/src/assets/images/exercise_w5_cm1_mailbox_1797251453548.jpg',
-  w5SixiemeCollab: '/src/assets/images/exercise_w5_6e_collab_1797251453702.jpg',
+  heroArchipelago: heroArchipelagoImg,
+  companionOwl: companionOwlImg,
+  heroWorld: heroWorldImg,
+  worldAtelier: worldAtelierImg,
+  deskHardware: deskHardwareImg,
+  folderBackpack: folderBackpackImg,
+  cableTroubleshoot: cableTroubleshootImg,
+  networkMap: networkMapImg,
+  worldPhare: worldPhareImg,
+  ce1CareDesk: ce1CareDeskImg,
+  ce2PrivacyChest: ce2PrivacyChestImg,
+  cm1PhishingScroll: cm1PhishingScrollImg,
+  sixiemePrivacyShield: sixiemePrivacyShieldImg,
+  worldArts: worldArtsImg,
+  w3Ce1Poster: w3Ce1PosterImg,
+  w3Ce2PhotoFrame: w3Ce2PhotoFrameImg,
+  w3Cm1Spreadsheet: w3Cm1SpreadsheetImg,
+  w3SixiemeMultimedia: w3SixiemeMultimediaImg,
+  worldObservatoire: worldObservatoireImg,
+  w4Ce1Browser: w4Ce1BrowserImg,
+  w4Cm1UrlTelescope: w4Cm1UrlTelescopeImg,
+  w4Cm2FactCheck: w4Cm2FactCheckImg,
+  worldPort: worldPortImg,
+  w5Ce1Postcard: w5Ce1PostcardImg,
+  w5Cm1Mailbox: w5Cm1MailboxImg,
+  w5SixiemeCollab: w5SixiemeCollabImg,
 } as const;
 
 export const GRADE_LEVELS: GradeLevelMeta[] = [

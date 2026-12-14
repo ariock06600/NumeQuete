@@ -12,15 +12,23 @@ const PORT = Number(process.env.PORT) || 3000;
 const IS_PRODUCTION = process.env.NODE_ENV === 'production';
 
 // speechMetadata and speechConfig require v1beta on @google/genai 3.x
-const ttsAi = new GoogleGenAI({
-  apiKey: process.env.GEMINI_API_KEY,
-  apiVersion: 'v1beta',
-  httpOptions: {
-    headers: {
-      'User-Agent': 'aistudio-build',
-    },
-  },
-});
+let ttsAi: GoogleGenAI | null = null;
+function getTtsClient(): GoogleGenAI | null {
+  const apiKey = process.env?.GEMINI_API_KEY;
+  if (!apiKey) return null;
+  if (!ttsAi) {
+    ttsAi = new GoogleGenAI({
+      apiKey,
+      apiVersion: 'v1beta',
+      httpOptions: {
+        headers: {
+          'User-Agent': 'aistudio-build',
+        },
+      },
+    });
+  }
+  return ttsAi;
+}
 
 const TTS_CACHE_LIMIT = 120;
 const ttsCache = new Map<string, string>();
@@ -57,7 +65,8 @@ async function startServer() {
     }
 
     const cleanText = rawText.slice(0, 420);
-    if (!process.env.GEMINI_API_KEY) {
+    const client = getTtsClient();
+    if (!client) {
       res.status(503).json({ error: 'Service audio Gemini non configuré.' });
       return;
     }
@@ -75,7 +84,7 @@ async function startServer() {
         : 'Warm, friendly, clear French storyteller speaking naturally';
 
     try {
-      const response = await ttsAi.models.generateContent({
+      const response = await client.models.generateContent({
         model: 'gemini-3.8-flash-lite-tts',
         contents: [
           {
